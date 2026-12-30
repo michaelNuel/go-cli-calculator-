@@ -51,7 +51,18 @@ func main() {
 		switch option {
 		case 1:
 			result = number1 + number2
-			fmt.Printf()
+			fmt.Printf("%g + %g = %g\n", number1, number2, result)
+		case 2:
+			result = number1 - number2
+			fmt.Printf("%g - %g = %g\n", number1, number2, result)
+		case 3:
+			result = number1 * number2
+			fmt.Printf("%g * %g = %g\n", number1, number2, result)
+		case 4:
+			result = number1 / number2
+			fmt.Printf("%g / %g = %g\n", number1, number2, result)
 		}
 	}
+
+	fmt.Println("Thank you for using the calculator!")
 }
